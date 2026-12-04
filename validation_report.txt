@@ -1,0 +1,5 @@
+DATA CLEANING REPORT
+--------------------
+Total Rows: 1
+Total Columns: 0
+Duplicate Rows: 0
